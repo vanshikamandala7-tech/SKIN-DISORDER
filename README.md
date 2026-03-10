@@ -6,7 +6,7 @@ This project focuses on classifying six types of erythemato-squamous skin diseas
 
 2️⃣ Models Implemented
 
-The following machine learning models were trained and evaluated:
+The following machine learning models were trained and evaluated::
 
 Logistic Regression
 
